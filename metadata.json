@@ -1,0 +1,6 @@
+{
+  "name": "البوابة القضائية العسكرية",
+  "description": "البوابة الإلكترونية الموحدة لقسم الشؤون القضائية العسكرية لمدينة NICE CITY لرفع الدعاوى والشكاوى والتظلمات ومتابعتها.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
